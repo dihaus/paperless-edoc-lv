@@ -1,0 +1,6 @@
+services:
+  webserver:
+    volumes:
+      - ./paperless_edoc:/usr/src/paperless/src/paperless_edoc
+    environment:
+      PAPERLESS_APPS: "paperless_edoc"
